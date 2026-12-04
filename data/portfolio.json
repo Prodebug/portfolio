@@ -134,8 +134,8 @@
       "itchId": "5281935",
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
-        "downloads": 36,
-        "views": 137,
+        "downloads": 39,
+        "views": 140,
         "plays": 0,
         "rating": 5.0
       }
@@ -217,7 +217,7 @@
       "itchUrl": "https://muov.itch.io/glance-up-winter-edition",
       "stats": {
         "downloads": 17,
-        "views": 88,
+        "views": 89,
         "plays": 79,
         "rating": 5.0
       }
@@ -266,5 +266,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T10:11:10Z"
+  "updatedAt": "2026-12-04T20:36:57Z"
 }
