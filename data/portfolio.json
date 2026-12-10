@@ -65,7 +65,7 @@
       "itchUrl": "https://muov.itch.io/hexagonia-2",
       "stats": {
         "downloads": 6,
-        "views": 26,
+        "views": 28,
         "plays": 16,
         "rating": 5.0
       }
@@ -103,7 +103,7 @@
       "itchUrl": "https://muov.itch.io/core-jacker",
       "stats": {
         "downloads": 6,
-        "views": 187,
+        "views": 188,
         "plays": 157,
         "rating": 5.0
       }
@@ -135,7 +135,7 @@
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
         "downloads": 39,
-        "views": 148,
+        "views": 150,
         "plays": 0,
         "rating": 5.0
       }
@@ -260,11 +260,11 @@
       "itchUrl": "https://muov.itch.io/hexagonia",
       "stats": {
         "downloads": 11,
-        "views": 52,
+        "views": 53,
         "plays": 10,
         "rating": 5.0
       }
     }
   ],
-  "updatedAt": "2026-12-10T02:45:38Z"
+  "updatedAt": "2026-12-10T19:26:26Z"
 }
