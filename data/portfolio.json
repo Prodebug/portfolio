@@ -134,8 +134,8 @@
       "itchId": "5281935",
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
-        "downloads": 40,
-        "views": 151,
+        "downloads": 43,
+        "views": 156,
         "plays": 0,
         "rating": 5.0
       }
@@ -174,7 +174,7 @@
       "itchUrl": "https://muov.itch.io/depth",
       "stats": {
         "downloads": 0,
-        "views": 31,
+        "views": 32,
         "plays": 22,
         "rating": 5.0
       }
@@ -266,5 +266,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T05:39:19Z"
+  "updatedAt": "2026-12-12T23:54:44Z"
 }
