@@ -27,50 +27,6 @@
   },
   "games": [
     {
-      "id": "hexagonia-2",
-      "title": "Hexagonia 2",
-      "tagline": "A 2D pixel-art platformer adventure about saving a shattered world across seven unstable dimensions.",
-      "year": 2026,
-      "role": "разработка",
-      "status": "released",
-      "genres": [
-        "Platformer",
-        "Adventure"
-      ],
-      "platforms": [
-        "Windows",
-        "Web"
-      ],
-      "description": "In this atmospheric 2D pixel-art platformer you play as Tao, a determined wanderer tasked with sealing the rifts that tore space, time, and the laws of nature themselves. Journey through seven unique realms, each with its own visual identity, rules, and dangers, as you collect the sacred Stones of Balance and return them to the Ancient Altar.",
-      "cover": "https://img.itch.zone/aW1nLzMyNDM4ODUwLnBuZw==/original/4WqTSB.png",
-      "shots": [
-        "https://img.itch.zone/aW1hZ2UvNTM4ODkxNC8zMjQzOTcyMS5wbmc=/original/cbOcAO.png",
-        "https://img.itch.zone/aW1hZ2UvNTM4ODkxNC8zMjQzOTcyMy5wbmc=/original/lhORki.png",
-        "https://img.itch.zone/aW1hZ2UvNTM4ODkxNC8zMjQzOTcyNC5wbmc=/original/F3t9x3.png",
-        "https://img.itch.zone/aW1hZ2UvNTM4ODkxNC8zMjQzOTcyMC5wbmc=/original/7VeSjc.png"
-      ],
-      "playUrl": "https://muov.itch.io/hexagonia-2",
-      "trailerUrl": "",
-      "repoUrl": "",
-      "featured": false,
-      "tags": [
-        "2D",
-        "Fantasy",
-        "Godot",
-        "Indie",
-        "Pixel Art",
-        "Singleplayer"
-      ],
-      "itchId": "5388914",
-      "itchUrl": "https://muov.itch.io/hexagonia-2",
-      "stats": {
-        "downloads": 6,
-        "views": 28,
-        "plays": 16,
-        "rating": 5.0
-      }
-    },
-    {
       "id": "core-jacker",
       "title": "Core Jacker",
       "tagline": "",
@@ -109,6 +65,45 @@
       }
     },
     {
+      "id": "depth",
+      "title": "Depth",
+      "tagline": "Dive deeper. Light is life.",
+      "year": 2026,
+      "role": "разработка",
+      "status": "released",
+      "genres": [
+        "Action"
+      ],
+      "platforms": [
+        "Windows",
+        "Web"
+      ],
+      "description": "Depth is an arcade game about diving to the bottom of the ocean, where light means life.\n\nYou pilot a bathyscaphe. The deeper you go, the darker it gets — and your lamp slowly dies. Collect glowing plankton, catch fish for points, dodge predators and electric jellyfish.\n\nWhat's inside:\n• Three depth zones: Twilight, Midnight, The Abyss\n• Bosses at the end of each zone\n• One-hit shield\n• Workshop upgrades (lamp, hull, magnet)\n• Achievements & daily challenge\n• High scores saved in the browser\n\nControls: mouse / touch, or arrows & WASD. Pause: Esc / P.\n\nRuns in the browser on PC and mobile — no install needed.",
+      "cover": "https://img.itch.zone/aW1nLzMxNjc4NTQ1LnBuZw==/315x250%23c/GJdV7J.png",
+      "shots": [
+        "https://img.itch.zone/aW1hZ2UvNTI3OTQwNi8zMTcwMTg4OS5wbmc=/original/P2NuDk.png"
+      ],
+      "playUrl": "https://muov.itch.io/depth",
+      "trailerUrl": "",
+      "repoUrl": "",
+      "featured": true,
+      "tags": [
+        "HTML5",
+        "Atmospheric",
+        "Arcade",
+        "Singleplayer",
+        "No AI"
+      ],
+      "itchId": "5279406",
+      "itchUrl": "https://muov.itch.io/depth",
+      "stats": {
+        "downloads": 0,
+        "views": 34,
+        "plays": 22,
+        "rating": 5.0
+      }
+    },
+    {
       "id": "exeforge",
       "title": "ExeForge",
       "tagline": "Turn your HTML projects and Python scripts into Windows executable applications (.exe) with ExeForge.",
@@ -141,45 +136,6 @@
       }
     },
     {
-      "id": "depth",
-      "title": "Depth",
-      "tagline": "Dive deeper. Light is life.",
-      "year": 2026,
-      "role": "разработка",
-      "status": "released",
-      "genres": [
-        "Action"
-      ],
-      "platforms": [
-        "Windows",
-        "Web"
-      ],
-      "description": "Depth is an arcade game about diving to the bottom of the ocean, where light means life.\n\nYou pilot a bathyscaphe. The deeper you go, the darker it gets — and your lamp slowly dies. Collect glowing plankton, catch fish for points, dodge predators and electric jellyfish.\n\nWhat's inside:\n• Three depth zones: Twilight, Midnight, The Abyss\n• Bosses at the end of each zone\n• One-hit shield\n• Workshop upgrades (lamp, hull, magnet)\n• Achievements & daily challenge\n• High scores saved in the browser\n\nControls: mouse / touch, or arrows & WASD. Pause: Esc / P.\n\nRuns in the browser on PC and mobile — no install needed.",
-      "cover": "https://img.itch.zone/aW1nLzMxNjc4NTQ1LnBuZw==/original/KThFRj.png",
-      "shots": [
-        "https://img.itch.zone/aW1hZ2UvNTI3OTQwNi8zMTcwMTg4OS5wbmc=/original/P2NuDk.png"
-      ],
-      "playUrl": "https://muov.itch.io/depth",
-      "trailerUrl": "",
-      "repoUrl": "",
-      "featured": true,
-      "tags": [
-        "HTML5",
-        "Atmospheric",
-        "Arcade",
-        "Singleplayer",
-        "No AI"
-      ],
-      "itchId": "5279406",
-      "itchUrl": "https://muov.itch.io/depth",
-      "stats": {
-        "downloads": 0,
-        "views": 32,
-        "plays": 22,
-        "rating": 5.0
-      }
-    },
-    {
       "id": "glance-up-halloween-edition",
       "title": "Glance Up: Winter Edition",
       "tagline": "",
@@ -195,7 +151,7 @@
         "Web"
       ],
       "description": "❄️ WINTER EVENT IS LIVE! ❄️\nGlance Up is a pixel-art endless jumper. Climb higher, dodge tree monsters and collect coins.\n\nControls: touch on mobile / keyboard on PC.\nSwitch Winter mode on or off in the main menu.\nLanguages: Russian / English (in Settings).",
-      "cover": "https://img.itch.zone/aW1nLzMxOTc4NDYwLmpwZw==/original/Qi6cTd.jpg",
+      "cover": "https://img.itch.zone/aW1nLzMxOTc4NDYwLmpwZw==/315x250%23c/qm8ReY.jpg",
       "shots": [
         "https://img.itch.zone/aW1hZ2UvNTI0NTU5MC8zMTk3Nzk0MS5wbmc=/original/%2BPtxxF.png",
         "https://img.itch.zone/aW1hZ2UvNTI0NTU5MC8zMTk3Nzk0Mi5wbmc=/original/E57LkO.png",
@@ -217,7 +173,7 @@
       "itchUrl": "https://muov.itch.io/glance-up-winter-edition",
       "stats": {
         "downloads": 17,
-        "views": 90,
+        "views": 91,
         "plays": 79,
         "rating": 5.0
       }
@@ -264,7 +220,51 @@
         "plays": 10,
         "rating": 5.0
       }
+    },
+    {
+      "id": "hexagonia-2",
+      "title": "Hexagonia 2",
+      "tagline": "A 2D pixel-art platformer adventure about saving a shattered world across seven unstable dimensions.",
+      "year": 2026,
+      "role": "разработка",
+      "status": "released",
+      "genres": [
+        "Platformer",
+        "Adventure"
+      ],
+      "platforms": [
+        "Windows",
+        "Web"
+      ],
+      "description": "In this atmospheric 2D pixel-art platformer you play as Tao, a determined wanderer tasked with sealing the rifts that tore space, time, and the laws of nature themselves. Journey through seven unique realms, each with its own visual identity, rules, and dangers, as you collect the sacred Stones of Balance and return them to the Ancient Altar.",
+      "cover": "https://img.itch.zone/aW1nLzMyNDM4ODUwLnBuZw==/original/4WqTSB.png",
+      "shots": [
+        "https://img.itch.zone/aW1hZ2UvNTM4ODkxNC8zMjQzOTcyMS5wbmc=/original/cbOcAO.png",
+        "https://img.itch.zone/aW1hZ2UvNTM4ODkxNC8zMjQzOTcyMy5wbmc=/original/lhORki.png",
+        "https://img.itch.zone/aW1hZ2UvNTM4ODkxNC8zMjQzOTcyNC5wbmc=/original/F3t9x3.png",
+        "https://img.itch.zone/aW1hZ2UvNTM4ODkxNC8zMjQzOTcyMC5wbmc=/original/7VeSjc.png"
+      ],
+      "playUrl": "https://muov.itch.io/hexagonia-2",
+      "trailerUrl": "",
+      "repoUrl": "",
+      "featured": false,
+      "tags": [
+        "2D",
+        "Fantasy",
+        "Godot",
+        "Indie",
+        "Pixel Art",
+        "Singleplayer"
+      ],
+      "itchId": "5388914",
+      "itchUrl": "https://muov.itch.io/hexagonia-2",
+      "stats": {
+        "downloads": 6,
+        "views": 28,
+        "plays": 16,
+        "rating": 5.0
+      }
     }
   ],
-  "updatedAt": "2026-12-13T12:55:08Z"
+  "updatedAt": "2026-12-14T06:16:36Z"
 }
