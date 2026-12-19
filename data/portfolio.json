@@ -103,7 +103,7 @@
       "itchUrl": "https://muov.itch.io/core-jacker",
       "stats": {
         "downloads": 7,
-        "views": 192,
+        "views": 193,
         "plays": 157,
         "rating": 5.0
       }
@@ -135,7 +135,7 @@
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
         "downloads": 46,
-        "views": 169,
+        "views": 171,
         "plays": 0,
         "rating": 5.0
       }
@@ -217,7 +217,7 @@
       "itchUrl": "https://muov.itch.io/glance-up-winter-edition",
       "stats": {
         "downloads": 17,
-        "views": 91,
+        "views": 92,
         "plays": 79,
         "rating": 5.0
       }
@@ -264,7 +264,35 @@
         "plays": 10,
         "rating": 5.0
       }
+    },
+    {
+      "id": "umbraforge",
+      "title": "UmbraForge",
+      "tagline": "",
+      "year": 2026,
+      "role": "разработка",
+      "status": "released",
+      "genres": [],
+      "platforms": [
+        "Windows",
+        "Web"
+      ],
+      "description": "",
+      "cover": "https://img.itch.zone/aW1nLzMzOTk2NTAwLnBuZw==/315x250%23c/RU9jtS.png",
+      "shots": [],
+      "playUrl": "https://muov.itch.io/umbraforge",
+      "trailerUrl": "",
+      "repoUrl": "",
+      "featured": false,
+      "tags": [],
+      "itchId": "5627163",
+      "itchUrl": "https://muov.itch.io/umbraforge",
+      "stats": {
+        "downloads": 0,
+        "views": 0,
+        "plays": 0
+      }
     }
   ],
-  "updatedAt": "2026-12-18T20:25:49Z"
+  "updatedAt": "2026-12-19T04:44:03Z"
 }
