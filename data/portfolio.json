@@ -134,8 +134,8 @@
       "itchId": "5281935",
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
-        "downloads": 47,
-        "views": 171,
+        "downloads": 48,
+        "views": 173,
         "plays": 0,
         "rating": 5.0
       }
@@ -155,7 +155,7 @@
         "Web"
       ],
       "description": "Depth is an arcade game about diving to the bottom of the ocean, where light means life.\n\nYou pilot a bathyscaphe. The deeper you go, the darker it gets — and your lamp slowly dies. Collect glowing plankton, catch fish for points, dodge predators and electric jellyfish.\n\nWhat's inside:\n• Three depth zones: Twilight, Midnight, The Abyss\n• Bosses at the end of each zone\n• One-hit shield\n• Workshop upgrades (lamp, hull, magnet)\n• Achievements & daily challenge\n• High scores saved in the browser\n\nControls: mouse / touch, or arrows & WASD. Pause: Esc / P.\n\nRuns in the browser on PC and mobile — no install needed.",
-      "cover": "https://img.itch.zone/aW1nLzMxNjc4NTQ1LnBuZw==/original/GJdV7J.png",
+      "cover": "https://img.itch.zone/aW1nLzMxNjc4NTQ1LnBuZw==/original/KThFRj.png",
       "shots": [
         "https://img.itch.zone/aW1hZ2UvNTI3OTQwNi8zMTcwMTg4OS5wbmc=/original/P2NuDk.png"
       ],
@@ -174,7 +174,7 @@
       "itchUrl": "https://muov.itch.io/depth",
       "stats": {
         "downloads": 0,
-        "views": 37,
+        "views": 38,
         "plays": 22,
         "rating": 5.0
       }
@@ -216,7 +216,7 @@
       "itchId": "5245590",
       "itchUrl": "https://muov.itch.io/glance-up-winter-edition",
       "stats": {
-        "downloads": 17,
+        "downloads": 18,
         "views": 92,
         "plays": 79,
         "rating": 5.0
@@ -259,12 +259,40 @@
       "itchId": "4820915",
       "itchUrl": "https://muov.itch.io/hexagonia",
       "stats": {
-        "downloads": 11,
+        "downloads": 12,
         "views": 57,
         "plays": 10,
         "rating": 5.0
       }
+    },
+    {
+      "id": "umbraforge",
+      "title": "UmbraForge",
+      "tagline": "",
+      "year": 2026,
+      "role": "разработка",
+      "status": "released",
+      "genres": [],
+      "platforms": [
+        "Windows",
+        "Web"
+      ],
+      "description": "",
+      "cover": "https://img.itch.zone/aW1nLzMzOTk2NTAwLnBuZw==/315x250%23c/RU9jtS.png",
+      "shots": [],
+      "playUrl": "https://muov.itch.io/umbraforge",
+      "trailerUrl": "",
+      "repoUrl": "",
+      "featured": false,
+      "tags": [],
+      "itchId": "5627163",
+      "itchUrl": "https://muov.itch.io/umbraforge",
+      "stats": {
+        "downloads": 0,
+        "views": 0,
+        "plays": 0
+      }
     }
   ],
-  "updatedAt": "2026-12-22T02:01:48Z"
+  "updatedAt": "2026-12-22T11:15:01Z"
 }
