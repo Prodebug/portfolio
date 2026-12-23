@@ -135,7 +135,7 @@
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
         "downloads": 49,
-        "views": 173,
+        "views": 174,
         "plays": 0,
         "rating": 5.0
       }
@@ -174,7 +174,7 @@
       "itchUrl": "https://muov.itch.io/depth",
       "stats": {
         "downloads": 0,
-        "views": 38,
+        "views": 39,
         "plays": 22,
         "rating": 5.0
       }
@@ -294,5 +294,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T00:16:35Z"
+  "updatedAt": "2026-12-23T11:19:11Z"
 }
