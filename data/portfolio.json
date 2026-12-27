@@ -65,7 +65,7 @@
       "itchUrl": "https://muov.itch.io/hexagonia-2",
       "stats": {
         "downloads": 9,
-        "views": 29,
+        "views": 31,
         "plays": 16,
         "rating": 5.0
       }
@@ -134,8 +134,8 @@
       "itchId": "5281935",
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
-        "downloads": 49,
-        "views": 177,
+        "downloads": 50,
+        "views": 178,
         "plays": 0,
         "rating": 5.0
       }
@@ -217,7 +217,7 @@
       "itchUrl": "https://muov.itch.io/glance-up-winter-edition",
       "stats": {
         "downloads": 20,
-        "views": 93,
+        "views": 95,
         "plays": 79,
         "rating": 5.0
       }
@@ -294,5 +294,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T05:15:03Z"
+  "updatedAt": "2026-12-27T15:13:38Z"
 }
