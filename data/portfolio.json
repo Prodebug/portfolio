@@ -64,7 +64,7 @@
       "itchId": "5388914",
       "itchUrl": "https://muov.itch.io/hexagonia-2",
       "stats": {
-        "downloads": 10,
+        "downloads": 11,
         "views": 31,
         "plays": 16,
         "rating": 5.0
@@ -135,7 +135,7 @@
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
         "downloads": 50,
-        "views": 183,
+        "views": 184,
         "plays": 0,
         "rating": 5.0
       }
@@ -173,7 +173,7 @@
       "itchId": "5279406",
       "itchUrl": "https://muov.itch.io/depth",
       "stats": {
-        "downloads": 1,
+        "downloads": 2,
         "views": 46,
         "plays": 22,
         "rating": 5.0
@@ -294,5 +294,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T01:18:38Z"
+  "updatedAt": "2027-01-01T12:27:01Z"
 }
