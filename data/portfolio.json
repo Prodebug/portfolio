@@ -135,7 +135,7 @@
       "itchUrl": "https://muov.itch.io/exeforge",
       "stats": {
         "downloads": 50,
-        "views": 182,
+        "views": 183,
         "plays": 0,
         "rating": 5.0
       }
@@ -174,7 +174,7 @@
       "itchUrl": "https://muov.itch.io/depth",
       "stats": {
         "downloads": 1,
-        "views": 45,
+        "views": 46,
         "plays": 22,
         "rating": 5.0
       }
@@ -216,7 +216,7 @@
       "itchId": "5245590",
       "itchUrl": "https://muov.itch.io/glance-up-winter-edition",
       "stats": {
-        "downloads": 20,
+        "downloads": 21,
         "views": 95,
         "plays": 79,
         "rating": 5.0
@@ -294,5 +294,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T16:12:01Z"
+  "updatedAt": "2027-01-01T01:18:38Z"
 }
